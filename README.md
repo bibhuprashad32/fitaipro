@@ -1,12 +1,12 @@
 # 🏋️‍♂️ FitAiPro - AI Fitness Tracker
 
-AIFitPro is an **AI-powered fitness tracker application** built with **Java Spring Boot (Microservices)**, **React**, **MongoDB**, **PostgreSQL**, and **Keycloak Authentication**.  
+FitAiPro is an **AI-powered fitness tracker application** built with **Java Spring Boot (Microservices)**, **React**, **MongoDB**, **PostgreSQL**, and **Keycloak Authentication**.  
 It leverages **RabbitMQ** for asynchronous communication and integrates with **Gemini LLM** to generate personalized fitness activity recommendations.
 
 ---
 ## 🏗️ System Architecture
 
-Below is the architecture diagram of AIFitPro:  
+Below is the architecture diagram of FitAiPro:  
 
 ![Architecture](https://github.com/bibhuprashad32/FitAIPro/blob/main/Screenshot%202025-08-16%20213236.png)
 
